@@ -1,0 +1,2 @@
+The Virtual DOM is an in-memory copy of the real DOM. React updates the Virtual DOM first, 
+compares it with the previous version, and only applies the minimal changes to the real DOM. This makes UI updates much faster.
